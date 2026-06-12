@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prototipo</title>
+    <style>
+        body{
+            height: 100%;
+            width: 100%;
+        }
+        header{
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr;
+            background-color: rgb(37, 37, 37);
+            color: aliceblue;
+            
+        }
+        .sinEstilo{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        ul li{
+            margin-left: 15px;
+            font-size: 20px;
+        }
+        .logo img{
+            width: 50px;
+            height: 50px;
+            margin-top: 10px;
+        }
+        nav{
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: linear-gradient(to bottom, rgb(37, 37, 37) 60%, #ffffff 40%)
+
+        }
+        nav img{
+            width: 85%;
+            height: auto;
+        }
+    .logoEncima{
+        position: absolute;
+        justify-content: flex-end;
+        top: 20px;
+        right: 5.5%;
+        background-color: #ffffff;
+    }
+
+
+    div h1{
+        text-align: center;
+    }
+    .bloque{
+        width: 300px;
+        background-color: white;
+        text-align: center;
+        padding: 15px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        border-radius: 10px;
+}
+    .bloque img{
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 5px;
+    }
+    .contenedorBloques{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: -80px;
+    position: relative;
+    z-index: 10;
+    }
+    ul li{
+        margin-left: 15px;
+        font-size: 20px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    ul li:hover{
+        color: rgb(97, 96, 94);
+    }
+
+    </style> 
+<body>
+    <header>
+        <h1>Reuters Solicitors</h1>
+        <ul class="sinEstilo">
+            <li>
+                Home
+            </li>
+            <li>
+                About
+            </li>
+            <li>
+                Services
+            </li>
+            <li>
+                Contact
+            </li>
+            <li>
+                busqueda
+            </li>                        
+        </ul>
+        <div class="logo">
+            <img src="Instagram_logo_2022.svg.png" alt="">
+            <img src="2023_Facebook_icon.svg.png" alt="">
+            <img src="YouTube_full-color_icon_(2017).svg.png" alt="">
+            <img src="Logo_of_Twitter.svg.png" alt="">
+        </div>
+    </header>
+
+    <nav>
+        <img src="agilizar-expediente-de-extranjeria-2-2.webp" alt="">
+        <div class="logoEncima">
+            <img src="Logo-Reuters-Solicitors.png" alt="">
+        </div>
+
+        
+    </nav>
+
+    <section class="contenedorBloques">
+        <div class="bloque">
+            <img src="asesoria-fiscal.jpg" alt="">
+            <h2>Asesoría Legal</h2>
+            <p>Ofrecemos asesoramiento jurídico especializado para particulares y empresas.</p>
+        </div>
+
+        <div class="bloque">
+            <img src="servicios-de-extranjeria-madrid-legal.jpg" alt="">
+            <h2>Extranjería</h2>
+            <p>Gestión de permisos de residencia, nacionalidad y trámites migratorios.</p>
+        </div>
+
+        <div class="bloque">
+            <img src="articulos-31759.jpg" alt="">
+            <h2>Consultoría</h2>
+            <p>Soluciones personalizadas para resolver cualquier situación legal.</p>
+        </div>
+    </section>
+
+
+    <aside>
+
+    </aside>
+
+
+
+
+    <footer>
+
+
+    </footer>
+</body>

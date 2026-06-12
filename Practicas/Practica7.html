@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 7</title>
+        <script>
+  tailwind.config = {
+    theme: { extend: { fontFamily: { serif: ['Playfair Display', 'serif'] } } }
+  }
+</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+
+</head>
+<body class="grid grid-cols-[15%_85%] grid-rows-[auto_1fr] min-h-screen bg-[#F5F5F0] w-screen min-h">
+    <header class="col-start-2 col-end-3 flex justify-between items-center ml-[13px] border-b border-gray-300 px-4 py-3"> 
+
+        <div class="col-start-1 flex text-[16px] text-gray-500 tracking-widest">
+            <h2 class="mr-[17px]">ES</h2>
+            <h2 class="mr-[17px]">EN</h2>
+        </div>
+        <div class="col-start-2 text-[13px] border border-[#1A1A2E] px-6 py-2 tracking-widest">
+            <h2 class="text-center">CONSULTA GRATUITA</h2>
+        </div>
+
+    </header>
+    <aside class="row-start-1 row-end-4 bg-[#1A1A2E] border-r border-[#C9A84C] flex flex-col justify-between p-6">
+        <div>
+            <div class="w-[44px] h-[44px] border border-[#C9A84C] flex items-center justify-center mb-3">
+                <span class="font-serif text-[#C9A84C] text-[18px] font-semibold">RS</span>
+            </div>
+            <p class="text-white font-serif text-[15px] leading-snug">Reuters Solicitors<br>Abogados</p>
+            <p class="text-[#C9A84C] text-[10px] tracking-[3px] uppercase mt-1">Desde 2026</p>
+
+            <ul class="grid ml-[23px] text-white mt-[34px]">
+                <li class="mt-[34px] hover:underline cursor-pointer text-[#B0B0C0]">Inicio</li>
+                <li class="mt-[34px] hover:underline cursor-pointer text-[#B0B0C0]">Servicios</li>
+                <li class="mt-[34px] hover:underline cursor-pointer text-[#B0B0C0]">
+                    El equipo</li>
+                <li class="mt-[34px] hover:underline cursor-pointer text-[#B0B0C0]">Blog</li>
+                <li class="mt-[34px] border-l-2 border-[#C9A84C] pl-3 flex items-center gap-2 cursor-pointer">
+                    <span class="w-[6px] h-[6px] rounded-full bg-[#C9A84C]"></span>Contacto</li>
+            </ul>
+        </div>
+
+        <div>
+            <hr class="border-gray-600 mb-3">
+            <p class="text-[#555570] text-[11px]">© 2026 Practicas</p>
+        </div>
+    </aside>
+
+    <nav class="col-start-2 row-start-2 bg-[#F5F5F0] p-4 m-[20px]">
+
+        <h2 class="text-[11px] text-[#C9A84C] tracking-[3px] uppercase mb-6">Contacto</h2>
+        <h1 class="font-serif text-6xl leading-tight mb-6">Estamos aquí para <em class="italic text-[#C9A84C]"> ayudarte  </em></h1>
+        <p class="text-gray-500 text-[14px] leading-relaxed max-w-lg mb-8">Puedes contactarnos por teléfono, email o visitar nuestra oficina. Respondemos en menos de 24 horas.</p>
+        <div class="grid grid-cols-2 gap-12"> 
+            <div class="col-start-1">
+            <h2 class="text-[11px] text-[#C9A84C] tracking-[3px] uppercase ">Direccion</h2>
+            <p class="mb-6">Calle Colón 12, 3º 46004 Valencia</p>
+
+            <h2 class="text-[11px] text-[#C9A84C] tracking-[3px] uppercase">Teléfono</h2>
+            <p class="mb-6">+34 963 000 000</p>
+
+
+            <h2 class="text-[11px] text-[#C9A84C] tracking-[3px] uppercase ">Email</h2>
+            <p class="mb-6">contacto@practicas.es</p>
+
+            <h2 class="text-[11px] text-[#C9A84C] tracking-[3px] uppercase ">Horario</h2>
+            <p class="mb-6">Lun – Vie: 9:00 – 19:00</p>
+            </div>
+
+            <div class="col-start-2">
+                <label for="Nombre" class="block mb-1">Nombre</label>
+                <input type="text" class="block w-full border border-gray-300 bg-white px-3 py-2 mb-4 text-[13px]">
+                
+                <label for="Email" class="block mb-1">Email</label>
+                <input type="text" class="block w-full border border-gray-300 bg-white px-3 py-2 mb-4 text-[13px]">
+
+                <label for="Asunto" class="block mb-1">Asunto</label>
+                <input type="text" class="block w-full border border-gray-300 bg-white px-3 py-2 mb-4 text-[13px]">
+
+                <label for="Mensaje" class="block mb-1">Mensaje</label>
+                <textarea class="block w-full border border-gray-300 bg-white px-3 py-2 mb-4 text-[13px] h-[100px]"></textarea>
+
+                <button class="bg-[#1A1A2E] text-[#C9A84C] border border-[#1A1A2E] px-6 py-3 text-[12px] tracking-widest cursor-pointer">
+                    ENVIAR MENSAJE
+                </button>
+
+            </div>
+        </div>
+
+
+
+    </nav>
+
+</body>
+</html>
